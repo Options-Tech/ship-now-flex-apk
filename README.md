@@ -37,7 +37,17 @@ Repositório **público** dedicado exclusivamente à distribuição oficial do a
 > Aponta para a API de homologação (`https://api-v2.shipnowflex.com.br`) e pode ser instalado **lado a lado** com o app de produção (`com.example.ship_now_flex_mobile_flutter.homolog`).
 
 <!-- HOMOLOG:START -->
-_Nenhuma build de homologação publicada pela esteira ainda. Ao abrir PR ou realizar push na branch `homologa`, esta seção será atualizada automaticamente._
+| Campo | Valor |
+| :--- | :--- |
+| **Versão Homologação** | `v3.0.0-rc.2+97` |
+| **Origem** | `PR #45 (develop → homologa)` |
+| **API Apontada** | `https://api-v2.shipnowflex.com.br` |
+| **Data da Publicação** | `2026-12-10` |
+| **Tamanho do APK** | `136.2 MB` |
+| **SHA-256** | `f751a75b928a6c7c0160dff3d82540185cb6b8bc4411ad571296a0f876ce0510` |
+
+- **Download direto (Homologação atual):** [ship-now-flex-homolog.apk (`v-homolog`)](https://github.com/Options-Tech/ship-now-flex-apk/releases/download/v-homolog/ship-now-flex-homolog.apk)
+- **Manifesto de atualização (HML):** [latest-homolog.json (`v-homolog`)](https://github.com/Options-Tech/ship-now-flex-apk/releases/download/v-homolog/latest-homolog.json)
 <!-- HOMOLOG:END -->
 
 ---
@@ -50,6 +60,7 @@ A cada nova publicação gerada pela esteira de CI/CD, uma nova linha é adicion
 | Versão | Build | Data | Status | Download APK | Release |
 | :--- | :---: | :---: | :--- | :--- | :--- |
 | `v2.0.0+95` | `95` | `2026-07-14` | ✅ Produção (Atual) | [ship-now-flex.apk](https://github.com/Options-Tech/ship-now-flex-apk/releases/download/v-latest/ship-now-flex.apk) | [v-latest](https://github.com/Options-Tech/ship-now-flex-apk/releases/tag/v-latest) |
+| `v3.0.0-rc.2+97` | `97` | `2026-12-10` | 🧪 Homologação (Atual) | [ship-now-flex-homolog.apk](https://github.com/Options-Tech/ship-now-flex-apk/releases/download/v-homolog/ship-now-flex-homolog.apk) | [v-homolog](https://github.com/Options-Tech/ship-now-flex-apk/releases/tag/v-homolog) |
 <!-- RELEASES:END -->
 
 ---
