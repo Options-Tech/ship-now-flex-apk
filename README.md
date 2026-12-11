@@ -39,12 +39,12 @@ Repositório **público** dedicado exclusivamente à distribuição oficial do a
 <!-- HOMOLOG:START -->
 | Campo | Valor |
 | :--- | :--- |
-| **Versão Homologação** | `v3.0.0-rc.2+97` |
-| **Origem** | `PR #45 (develop → homologa)` |
-| **API Apontada** | `https://api-v2.shipnowflex.com.br` |
-| **Data da Publicação** | `2026-12-10` |
+| **Versão Homologação** | `v3.0.0-rc.3+97` |
+| **Origem** | `PR #46 (develop → homologa)` |
+| **API Apontada** | `https://api-v2.shipnowflex.com.br/v1` |
+| **Data da Publicação** | `2026-12-11` |
 | **Tamanho do APK** | `136.2 MB` |
-| **SHA-256** | `f751a75b928a6c7c0160dff3d82540185cb6b8bc4411ad571296a0f876ce0510` |
+| **SHA-256** | `a9bace91752a7696c20285f88152d02753276a2bf66f8b9019f91a50bc6c90ca` |
 
 - **Download direto (Homologação atual):** [ship-now-flex-homolog.apk (`v-homolog`)](https://github.com/Options-Tech/ship-now-flex-apk/releases/download/v-homolog/ship-now-flex-homolog.apk)
 - **Manifesto de atualização (HML):** [latest-homolog.json (`v-homolog`)](https://github.com/Options-Tech/ship-now-flex-apk/releases/download/v-homolog/latest-homolog.json)
@@ -60,7 +60,8 @@ A cada nova publicação gerada pela esteira de CI/CD, uma nova linha é adicion
 | Versão | Build | Data | Status | Download APK | Release |
 | :--- | :---: | :---: | :--- | :--- | :--- |
 | `v2.0.0+95` | `95` | `2026-07-14` | ✅ Produção (Atual) | [ship-now-flex.apk](https://github.com/Options-Tech/ship-now-flex-apk/releases/download/v-latest/ship-now-flex.apk) | [v-latest](https://github.com/Options-Tech/ship-now-flex-apk/releases/tag/v-latest) |
-| `v3.0.0-rc.2+97` | `97` | `2026-12-10` | 🧪 Homologação (Atual) | [ship-now-flex-homolog.apk](https://github.com/Options-Tech/ship-now-flex-apk/releases/download/v-homolog/ship-now-flex-homolog.apk) | [v-homolog](https://github.com/Options-Tech/ship-now-flex-apk/releases/tag/v-homolog) |
+| `v3.0.0-rc.3+97` | `97` | `2026-12-11` | 🧪 Homologação (Atual) | [ship-now-flex-homolog.apk](https://github.com/Options-Tech/ship-now-flex-apk/releases/download/v-homolog/ship-now-flex-homolog.apk) | [v-homolog](https://github.com/Options-Tech/ship-now-flex-apk/releases/tag/v-homolog) |
+| `v3.0.0-rc.2+97` | `97` | `2026-12-10` | 🧪 Homologação (Anterior) | [ship-now-flex-homolog.apk](https://github.com/Options-Tech/ship-now-flex-apk/releases/download/v-homolog/ship-now-flex-homolog.apk) | [v-homolog](https://github.com/Options-Tech/ship-now-flex-apk/releases/tag/v-homolog) |
 <!-- RELEASES:END -->
 
 ---
