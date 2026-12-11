@@ -34,7 +34,7 @@ Repositório **público** dedicado exclusivamente à distribuição oficial do a
 
 ## Download da Versão de Homologação (HML)
 
-> Aponta para a API de homologação (`https://api-v2.shipnowflex.com.br`) e pode ser instalado **lado a lado** com o app de produção (`com.example.ship_now_flex_mobile_flutter.homolog`).
+> Aponta para a API de homologação (`https://api-v2.shipnowflex.com.br/v1`) e pode ser instalado **lado a lado** com o app de produção (`com.example.ship_now_flex_mobile_flutter.homolog`).
 
 <!-- HOMOLOG:START -->
 | Campo | Valor |
@@ -110,7 +110,7 @@ A publicação neste repositório é 100% automatizada pelos workflows do reposi
 
 - **Homologação (`homologa` — [`release-homolog.yml`](https://github.com/Options-Tech-Company/ship-now-flex-mobile-flutter/blob/main/.github/workflows/release-homolog.yml)):**
   - Disparado automaticamente em **Pull Request** ou **Push** na branch `homologa` (e manualmente via `workflow_dispatch`).
-  - Compila o app apontando para a API de homologação (`https://api-v2.shipnowflex.com.br`) e com sufixo de pacote `.homolog` (permitindo instalar junto com o app de produção no mesmo celular).
+  - Compila o app apontando para a API de homologação (`https://api-v2.shipnowflex.com.br/v1`) e com sufixo de pacote `.homolog` (permitindo instalar junto com o app de produção no mesmo celular).
   - Aceita **versões abertas** (`X.Y.Z-hml.1+B`) ou **fechadas** (`X.Y.Z+B`).
   - Atualiza a tag fixa `v-homolog` (`ship-now-flex-homolog.apk` + `latest-homolog.json`) e, em pushes com versão aberta, publica uma pré-release versionada `v<versão>+<build>`.
 - **Produção (`main` — [`release-latest.yml`](https://github.com/Options-Tech-Company/ship-now-flex-mobile-flutter/blob/main/.github/workflows/release-latest.yml)):**
